@@ -1,0 +1,11 @@
+ID,code,description,createdAt,createdBy,modifiedAt,modifiedBy
+4800481d-994c-4ce5-bd49-0bd6dd2006ff,de-4800481,description-4800481,2005-01-22T00:00:00.000Z,createdBy.2uw2p@example.org,2023-05-04T00:00:00.000Z,modifiedBy.2uw2p@example.org
+48004825-602b-48ab-99f1-ed3812ef0c21,de-4800482,description-4800482,2012-08-01T00:00:00.000Z,createdBy.2uw2q@example.net,2013-11-16T00:00:00.000Z,modifiedBy.2uw2q@example.net
+4800483b-1428-41d1-9f85-5c2de6084fcf,de-4800483,description-4800483,2015-09-04T00:00:00.000Z,createdBy.2uw2r@example.org,2011-09-20T00:00:00.000Z,modifiedBy.2uw2r@example.com
+48004841-87b4-4218-a83a-5f87f351ac61,de-4800484,description-4800484,2011-11-05T00:00:00.000Z,createdBy.2uw2s@example.org,2014-01-24T00:00:00.000Z,modifiedBy.2uw2s@example.net
+4800485b-cce8-4da0-b08a-73f8f476f146,de-4800485,description-4800485,2011-12-30T00:00:00.000Z,createdBy.2uw2t@example.org,2011-12-24T00:00:00.000Z,modifiedBy.2uw2t@example.com
+48004867-b024-44d3-9746-c664958d48ac,de-4800486,description-4800486,2019-03-06T00:00:00.000Z,createdBy.2uw2u@example.org,2017-06-13T00:00:00.000Z,modifiedBy.2uw2u@example.org
+48004870-b4ca-4248-8bb0-6851598079e0,de-4800487,description-4800487,2017-06-25T00:00:00.000Z,createdBy.2uw2v@example.com,2008-08-19T00:00:00.000Z,modifiedBy.2uw2v@example.org
+48004887-bdc9-415c-9221-241f7a6f1a91,de-4800488,description-4800488,2011-12-17T00:00:00.000Z,createdBy.2uw2w@example.net,2013-01-12T00:00:00.000Z,modifiedBy.2uw2w@example.com
+4800489f-9a55-4934-8d15-14bae2286fda,de-4800489,description-4800489,2014-02-25T00:00:00.000Z,createdBy.2uw2x@example.org,2011-09-23T00:00:00.000Z,modifiedBy.2uw2x@example.org
+4800490d-461b-457b-9ec4-7346a341baa6,de-4800490,description-4800490,2009-06-13T00:00:00.000Z,createdBy.2uw2y@example.org,2006-08-19T00:00:00.000Z,modifiedBy.2uw2y@example.com
